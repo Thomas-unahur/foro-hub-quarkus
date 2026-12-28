@@ -2,7 +2,7 @@
 
 API REST para la gestión de un foro de discusión técnico con autenticación basada en **JSON Web Tokens (RS256)**, control de intentos de inicio de sesión, validación de reglas de negocio y persistencia relacional versionada con **Flyway**.
 
-Este proyecto constituye la migración nativa desde Spring Boot 3 hacia **Quarkus 3.15 LTS** sobre **Java 17**, implementada sin extensiones de compatibilidad con Spring.
+Este proyecto constituye la migración nativa desde Spring Boot 3 hacia **Quarkus 3.15 LTS** sobre **Java 17**.
 
 Para el detalle arquitectónico, diagramas de flujo, modelo entidad-relación y decisiones técnicas de la migración, consultar [DOCUMENTACION.md](./DOCUMENTACION.md).
 
