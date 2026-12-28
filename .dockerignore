@@ -1,0 +1,10 @@
+.git
+.gitignore
+.idea
+.vscode
+*.iml
+README.md
+DOCUMENTACION.md
+target/*
+!target/quarkus-app/
+!target/quarkus-app/**

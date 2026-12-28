@@ -61,6 +61,26 @@ La configuración en `src/main/resources/application.properties` está parametri
 java -jar target/quarkus-app/quarkus-run.jar
 ```
 
+### 4. Ejecución con Docker
+
+Construcción multi-stage autónoma (sin requerir JDK/Maven en el host):
+
+```bash
+docker build -t foro-hub-quarkus:latest .
+
+docker run --rm -p 8080:8080 \
+  -e DB_URL="jdbc:mysql://host.docker.internal:3306/foro-hub" \
+  -e DB_USERNAME="root" \
+  -e DB_PASSWORD="root" \
+  foro-hub-quarkus:latest
+```
+
+Construcción rápida usando el artefacto `fast-jar` ya compilado localmente (`target/quarkus-app`):
+
+```bash
+docker build -f src/main/docker/Dockerfile.jvm -t foro-hub-quarkus:jvm .
+```
+
 ---
 
 ## Uso Rápido de la API (Endpoints)
